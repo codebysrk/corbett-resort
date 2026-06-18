@@ -1,26 +1,38 @@
-@import "tailwindcss";
+/* Global Styles Reset & Variables */
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --font-serif: Georgia, serif;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Times New Roman', Times, serif;
+  
+  /* Earthy & Jungle Colors */
+  --bg-color: #FAF8F4;      /* Sandy warm cream */
+  --text-dark: #2A211B;     /* Mud Brown/Dark Charcoal */
+  --primary-green: #1E3D2F; /* Deep Jungle Green */
+  --primary-gold: #C8AE86;  /* Safari Gold */
+  --primary-gold-dark: #A88E68; /* Safari Dark Gold (for wood/bronze gradient) */
+  --logo-bg: #F4F1EA;       /* Warm beige */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+main {
+  width: 100%;
 }

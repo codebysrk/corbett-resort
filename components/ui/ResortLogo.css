@@ -1,0 +1,92 @@
+/* ResortLogo Component Styling */
+
+.logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--logo-bg, #f4f1ea);
+  transition: all 0.3s ease;
+  /* Mobile dimensions as default */
+  width: 120px;
+  height: 115px;
+  padding-bottom: 32px;
+  clip-path: polygon(100% 0, 100% 70%, 50% 100%, 0 70%, 0 0);
+}
+
+.logo-image {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  transition: all 0.3s ease;
+}
+
+.logo-title {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: #4a3b2c;
+  margin-top: 4px;
+  transition: all 0.3s ease;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.logo-subtitle {
+  font-size: 7px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: #8B7355;
+  margin-top: 2px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+/* Tablet Responsiveness */
+@media (min-width: 768px) {
+  .logo-container {
+    width: 150px;
+    height: 145px;
+    padding-bottom: 42px;
+  }
+
+  .logo-image {
+    width: 55px;
+    height: 55px;
+  }
+
+  .logo-title {
+    font-size: 1.05rem;
+    margin-top: 5px;
+  }
+
+  .logo-subtitle {
+    font-size: 8.5px;
+    letter-spacing: 0.12em;
+  }
+}
+
+/* Desktop Responsiveness */
+@media (min-width: 1024px) {
+  .logo-container {
+    width: 180px;
+    height: 180px;
+    padding-bottom: 50px;
+  }
+
+  .logo-image {
+    width: 70px;
+    height: 70px;
+  }
+
+  .logo-title {
+    font-size: 1.25rem;
+    margin-top: 6px;
+  }
+
+  .logo-subtitle {
+    font-size: 10px;
+    letter-spacing: 0.15em;
+  }
+}

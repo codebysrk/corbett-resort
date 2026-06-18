@@ -1,0 +1,177 @@
+/* AboutSection Component Styling */
+
+.about-section {
+  background-color: #faf8f5;
+  padding: 80px 20px;
+  border-bottom: 1px solid #ede8e0;
+  overflow: hidden;
+  position: relative;
+}
+
+.about-section::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: -20px;
+  width: 420px;
+  height: 420px;
+  background-image: url('/assets/images/sketch_bg.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: bottom right;
+  opacity: 0.25; /* Light watermark overlay */
+  pointer-events: none;
+  z-index: 1;
+}
+
+.about-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+/* Left Content Column */
+.about-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-subtitle {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: var(--primary-gold);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.about-title {
+  font-family: var(--font-serif);
+  font-size: 2.2rem;
+  font-weight: 400;
+  color: var(--primary-green);
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.about-text {
+  font-size: 0.95rem;
+  color: #55524c;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.about-text-secondary {
+  font-size: 0.9rem;
+  color: #77736c;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* .about-signature-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.signature-text {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.6rem;
+  color: #a88e68;
+}
+
+.signature-title {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #8B7355;
+  margin-top: 4px;
+} */
+
+/* Right Media Column */
+.about-media-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-image-container {
+  position: relative;
+  width: 100%;
+  max-width: 550px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  border-radius: 4px;
+  padding: 8px;
+  background-color: #ffffff;
+  border: 1px solid #e8e3d9;
+}
+
+.about-main-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 2px;
+}
+
+/* Gold Stamp Badge Overlay */
+.gold-stamp {
+  position: absolute;
+  bottom: -30px;
+  right: -20px;
+  width: 110px;
+  height: 110px;
+  background-color: #fcfbfa;
+  border: 2px solid #c8ae86;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 25px rgba(200, 174, 134, 0.2);
+  z-index: 5;
+  padding: 5px;
+}
+
+.stamp-inner {
+  width: 100%;
+  height: 100%;
+  border: 1px dashed #c8ae86;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #a88e68;
+}
+
+.stamp-year {
+  font-size: 0.55rem;
+  letter-spacing: 0.1em;
+  font-weight: bold;
+}
+
+.stamp-letter {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1;
+  margin: 2px 0;
+}
+
+/* Responsiveness (Desktop layout overrides) */
+@media (min-width: 768px) {
+  .about-container {
+    flex-direction: row;
+    gap: 80px;
+  }
+  
+  .about-title {
+    font-size: 2.8rem;
+  }
+}
